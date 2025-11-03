@@ -163,7 +163,6 @@ saved_model/
 *.ipynb_checkpoints
 
 # Data files
-data/
 data/*.csv
 data/*.tsv
 data/*.json
@@ -179,7 +178,6 @@ data/*.xls
 !data/README.md
 
 # Evaluation results
-evaluation/
 results/
 outputs/
 
